@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chocolate Day - For My Love</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background"></div>
+    
+    <header class="header"> 
+        <h1 class="title">🍫 Chocolate Day 🍫</h1>
+        <p class="subtitle">A Special Day, For A Special Someone</p>
+    </header>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="chocolate-box">
+                <div class="heart-container">
+                    <div class="heart"></div>
+                </div>
+                <p class="message">Happy Chocolate Day!</p>
+            </div>
+        </section>
+
+        <!-- Chocolate Selection -->
+        <section class="chocolates">
+            <h2>Choose Your Favorite Chocolate</h2>
+            <div class="chocolate-grid">
+                <div class="chocolate-item" onclick="selectChocolate(this)">
+                    <div class="chocolate dark"></div>
+                    <p>Dark Chocolate</p>
+                </div>
+                <div class="chocolate-item" onclick="selectChocolate(this)">
+                    <div class="chocolate milk"></div>
+                    <p>Milk Chocolate</p>
+                </div>
+                <div class="chocolate-item" onclick="selectChocolate(this)">
+                    <div class="chocolate white"></div>
+                    <p>White Chocolate</p>
+                </div>
+                <div class="chocolate-item" onclick="selectChocolate(this)">
+                    <div class="chocolate strawberry"></div>
+                    <p>Strawberry Delight</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Message -->
+        <section class="message-section">
+            <h2>For You, My Love</h2>
+            <div class="love-message">
+                <p>You are sweeter than any chocolate could ever be.</p>
+                <p>Life with you is like the finest chocolate bar,</p>
+                <p>Rich, smooth, and absolutely luxurious.</p>
+                <p>Thank you for being the chocolate to my heart. 💕</p>
+            </div>
+        </section>
+
+        <!-- Interactive Section -->
+        <section class="interactive">
+            <button class="btn" onclick="generateLoveQuote()">Generate Love Message</button>
+            <div id="quote-box" class="quote-box"></div>
+        </section>
+
+        <!-- 100 Varieties Section -->
+        <section class="varieties-section">
+            <button class="btn special" onclick="showChocolateVarieties()">Explore 100 Chocolate Varieties! 🍫</button>
+        </section>
+
+        <!-- Chocolate Varieties Grid -->
+        <div id="varieties-container" class="varieties-hidden">
+            <div class="varieties-header">
+                <h2>🍫 100 Types of Delicious Chocolates 🍫</h2>
+                <button class="btn close-btn" onclick="closeVarieties()">Close ✕</button>
+            </div>
+            <div id="chocolates-grid" class="chocolates-grid-big"></div>
+        </div>
+
+        <!-- Confetti Trigger -->
+        <section class="celebration">
+            <button class="btn special" onclick="celebrateWithConfetti()">Let's Celebrate! 🎉</button>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>💝 Made with Love on Chocolate Day 2026 💝</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
